@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "endpoint": "catalog-en-current.json",
+  "catalogSha256": "b7ebd6549292365d0cbe8a104e84799406c6c0a25ec3b2dc7625cc8db794e05e",
+  "levels": 119,
+  "optimizedFormerlyPinnedEditions": 8,
+  "layoutContracts": 119,
+  "behavior": "File SHA comes from the current catalog; layout/answer identity is checked independently. Image/clue-only revisions keep progress. Changed layouts need an explicit migration. New bytes get an immutable SHA-addressed URL.",
+  "oldEndpoint": "catalog-en-1.4.1.json",
+  "oldEndpointSha256": "18b1aaa99185316ef10b4946dbc6873da79b2a15f45bb0658bdee62592486e9b",
+  "oldEndpointChanged": false,
+  "verification": {
+    "resourcesAndSourceTests": 5,
+    "iOSLegacyMigrationScenarios": 30,
+    "iOSOptimizedPayloads": 119,
+    "iOSDynamicSHAAndOfflineCache": true,
+    "iOSUnsafePathsAndChangedLettersRejected": true,
+    "android": [
+      {
+        "platform": "ThemeCross Android",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0
+      },
+      {
+        "platform": "ThemeCross RuStore",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0
+      }
+    ]
+  },
+  "releasePackagesCreated": false,
+  "appVersionChanged": false,
+  "remaining": "Manual device verification after the next authorized build. Installed 1.4.2 clients keep their old endpoint until upgraded."
+}
