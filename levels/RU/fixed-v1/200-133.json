@@ -1,0 +1,2363 @@
+{
+  "type": "scanword_project",
+  "version": 2,
+  "language": "ru",
+  "cols": 13,
+  "rows": 18,
+  "difficulty": "medium",
+  "cells": [
+    {
+      "id": 0,
+      "r": 0,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 1,
+      "r": 0,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 2,
+      "r": 0,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 3,
+      "r": 0,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 4,
+      "r": 0,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Польза, добро",
+      "arrow": "arrow-r-d",
+      "targetWord": "БЛАГО"
+    },
+    {
+      "id": 5,
+      "r": 0,
+      "c": 5,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 6,
+      "r": 0,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Охотник или рыбак, нарушающий закон",
+      "arrow": "arrow-r-d",
+      "targetWord": "БРАКОНЬЕР"
+    },
+    {
+      "id": 7,
+      "r": 0,
+      "c": 7,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 8,
+      "r": 0,
+      "c": 8,
+      "val": "",
+      "type": "question",
+      "text": "Выслеживание и добыча диких животных",
+      "arrow": "arrow-d",
+      "targetWord": "ОХОТА"
+    },
+    {
+      "id": 9,
+      "r": 0,
+      "c": 9,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 10,
+      "r": 0,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Резкое воздействие кулаком или предметом",
+      "arrow": "arrow-l-d",
+      "targetWord": "УДАР"
+    },
+    {
+      "id": 11,
+      "r": 0,
+      "c": 11,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 12,
+      "r": 0,
+      "c": 12,
+      "val": "",
+      "type": "question",
+      "text": "Нижние конечности человека",
+      "arrow": "arrow-l-d",
+      "targetWord": "НОГИ"
+    },
+    {
+      "id": 13,
+      "r": 1,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 14,
+      "r": 1,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 15,
+      "r": 1,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 16,
+      "r": 1,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 17,
+      "r": 1,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Традиционная кавказская меховая шапка",
+      "arrow": "arrow-d-r",
+      "targetWord": "ПАПАХА"
+    },
+    {
+      "id": 18,
+      "r": 1,
+      "c": 5,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 19,
+      "r": 1,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Больница для рожениц",
+      "arrow": "arrow-r",
+      "targetWord": "РОДДОМ"
+    },
+    {
+      "id": 20,
+      "r": 1,
+      "c": 7,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 21,
+      "r": 1,
+      "c": 8,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 22,
+      "r": 1,
+      "c": 9,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 23,
+      "r": 1,
+      "c": 10,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 24,
+      "r": 1,
+      "c": 11,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 25,
+      "r": 1,
+      "c": 12,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 26,
+      "r": 2,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 27,
+      "r": 2,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 28,
+      "r": 2,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 29,
+      "r": 2,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 30,
+      "r": 2,
+      "c": 4,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 31,
+      "r": 2,
+      "c": 5,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 32,
+      "r": 2,
+      "c": 6,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 33,
+      "r": 2,
+      "c": 7,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 34,
+      "r": 2,
+      "c": 8,
+      "val": "Х",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 35,
+      "r": 2,
+      "c": 9,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 36,
+      "r": 2,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Насекомое с твёрдыми надкрыльями",
+      "arrow": "arrow-d",
+      "targetWord": "ЖУК"
+    },
+    {
+      "id": 37,
+      "r": 2,
+      "c": 11,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 38,
+      "r": 2,
+      "c": 12,
+      "val": "",
+      "type": "question",
+      "text": "Плотный округлый кусок снега или земли",
+      "arrow": "arrow-d",
+      "targetWord": "КОМ"
+    },
+    {
+      "id": 39,
+      "r": 3,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 40,
+      "r": 3,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "Что это за косметическое средство?",
+      "arrow": "arrow-d",
+      "targetWord": "ПОМАДА"
+    },
+    {
+      "id": 41,
+      "r": 3,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 42,
+      "r": 3,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 43,
+      "r": 3,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Место, через которое попадают внутрь",
+      "arrow": "arrow-d",
+      "targetWord": "ВХОД"
+    },
+    {
+      "id": 44,
+      "r": 3,
+      "c": 5,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 45,
+      "r": 3,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Небольшая плоская сладкая выпечка",
+      "arrow": "arrow-r",
+      "targetWord": "КОРЖИК"
+    },
+    {
+      "id": 46,
+      "r": 3,
+      "c": 7,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 47,
+      "r": 3,
+      "c": 8,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 48,
+      "r": 3,
+      "c": 9,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 49,
+      "r": 3,
+      "c": 10,
+      "val": "Ж",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 50,
+      "r": 3,
+      "c": 11,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 51,
+      "r": 3,
+      "c": 12,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 52,
+      "r": 4,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Сооружение, защищающее гавань от волн",
+      "arrow": "arrow-d-r",
+      "targetWord": "МОЛ"
+    },
+    {
+      "id": 53,
+      "r": 4,
+      "c": 1,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 54,
+      "r": 4,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Металлические отходы, предназначенные для переработки",
+      "arrow": "arrow-d",
+      "targetWord": "ЛОМ"
+    },
+    {
+      "id": 55,
+      "r": 4,
+      "c": 3,
+      "val": "",
+      "type": "question",
+      "text": "Верхняя часть одежды, охватывающая шею",
+      "arrow": "arrow-r",
+      "targetWord": "ВОРОТ"
+    },
+    {
+      "id": 56,
+      "r": 4,
+      "c": 4,
+      "val": "В",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 57,
+      "r": 4,
+      "c": 5,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 58,
+      "r": 4,
+      "c": 6,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 59,
+      "r": 4,
+      "c": 7,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 60,
+      "r": 4,
+      "c": 8,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 61,
+      "r": 4,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Неотвратимая судьба",
+      "arrow": "arrow-d",
+      "targetWord": "РОК"
+    },
+    {
+      "id": 62,
+      "r": 4,
+      "c": 10,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 63,
+      "r": 4,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Глаза в поэтической речи",
+      "arrow": "arrow-d",
+      "targetWord": "ОЧИ"
+    },
+    {
+      "id": 64,
+      "r": 4,
+      "c": 12,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 65,
+      "r": 5,
+      "c": 0,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 66,
+      "r": 5,
+      "c": 1,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 67,
+      "r": 5,
+      "c": 2,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 68,
+      "r": 5,
+      "c": 3,
+      "val": "",
+      "type": "question",
+      "text": "Приём работника за плату",
+      "arrow": "arrow-d",
+      "targetWord": "НАЁМ"
+    },
+    {
+      "id": 69,
+      "r": 5,
+      "c": 4,
+      "val": "Х",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 70,
+      "r": 5,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Отрывной талон",
+      "arrow": "arrow-d",
+      "targetWord": "КУПОН"
+    },
+    {
+      "id": 71,
+      "r": 5,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Советский аналог министра до 1946 года",
+      "arrow": "arrow-r",
+      "targetWord": "НАРКОМ"
+    },
+    {
+      "id": 72,
+      "r": 5,
+      "c": 7,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 73,
+      "r": 5,
+      "c": 8,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 74,
+      "r": 5,
+      "c": 9,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 75,
+      "r": 5,
+      "c": 10,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 76,
+      "r": 5,
+      "c": 11,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 77,
+      "r": 5,
+      "c": 12,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 78,
+      "r": 6,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Линза для коррекции зрения одного глаза",
+      "arrow": "arrow-r",
+      "targetWord": "МОНОКЛЬ"
+    },
+    {
+      "id": 79,
+      "r": 6,
+      "c": 1,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 80,
+      "r": 6,
+      "c": 2,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 81,
+      "r": 6,
+      "c": 3,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 82,
+      "r": 6,
+      "c": 4,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 83,
+      "r": 6,
+      "c": 5,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 84,
+      "r": 6,
+      "c": 6,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 85,
+      "r": 6,
+      "c": 7,
+      "val": "Ь",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 86,
+      "r": 6,
+      "c": 8,
+      "val": "",
+      "type": "question",
+      "text": "Местное название можжевельника",
+      "arrow": "arrow-d",
+      "targetWord": "ВЕРЕС"
+    },
+    {
+      "id": 87,
+      "r": 6,
+      "c": 9,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 88,
+      "r": 6,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Лента-закладка в переплёте книги",
+      "arrow": "arrow-d",
+      "targetWord": "ЛЯССЕ"
+    },
+    {
+      "id": 89,
+      "r": 6,
+      "c": 11,
+      "val": "Ч",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 90,
+      "r": 6,
+      "c": 12,
+      "val": "",
+      "type": "question",
+      "text": "Слой кожи под эпидермисом",
+      "arrow": "arrow-d",
+      "targetWord": "ДЕРМА"
+    },
+    {
+      "id": 91,
+      "r": 7,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Жоржи, бразильский писатель",
+      "arrow": "arrow-r",
+      "targetWord": "АМАДУ"
+    },
+    {
+      "id": 92,
+      "r": 7,
+      "c": 1,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 93,
+      "r": 7,
+      "c": 2,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 94,
+      "r": 7,
+      "c": 3,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 95,
+      "r": 7,
+      "c": 4,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 96,
+      "r": 7,
+      "c": 5,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 97,
+      "r": 7,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Древнегреческий математик, автор «Начал»",
+      "arrow": "arrow-r",
+      "targetWord": "ЕВКЛИД"
+    },
+    {
+      "id": 98,
+      "r": 7,
+      "c": 7,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 99,
+      "r": 7,
+      "c": 8,
+      "val": "В",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 100,
+      "r": 7,
+      "c": 9,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 101,
+      "r": 7,
+      "c": 10,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 102,
+      "r": 7,
+      "c": 11,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 103,
+      "r": 7,
+      "c": 12,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 104,
+      "r": 8,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Библейский пророк, предсказавший падение Ниневии",
+      "arrow": "arrow-d-r",
+      "targetWord": "НАУМ"
+    },
+    {
+      "id": 105,
+      "r": 8,
+      "c": 1,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 106,
+      "r": 8,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Имя актрисы Турман",
+      "arrow": "arrow-d",
+      "targetWord": "УМА"
+    },
+    {
+      "id": 107,
+      "r": 8,
+      "c": 3,
+      "val": "Ё",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 108,
+      "r": 8,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Густое блюдо из протёртых или размятых продуктов",
+      "arrow": "arrow-r",
+      "targetWord": "ПЮРЕ"
+    },
+    {
+      "id": 109,
+      "r": 8,
+      "c": 5,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 110,
+      "r": 8,
+      "c": 6,
+      "val": "Ю",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 111,
+      "r": 8,
+      "c": 7,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 112,
+      "r": 8,
+      "c": 8,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 113,
+      "r": 8,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Детский лагерь у горы Аю-Даг в Крыму",
+      "arrow": "arrow-d",
+      "targetWord": "АРТЕК"
+    },
+    {
+      "id": 114,
+      "r": 8,
+      "c": 10,
+      "val": "Я",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 115,
+      "r": 8,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Компактная подвесная лебёдка",
+      "arrow": "arrow-d",
+      "targetWord": "ТАЛЬ"
+    },
+    {
+      "id": 116,
+      "r": 8,
+      "c": 12,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 117,
+      "r": 9,
+      "c": 0,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 118,
+      "r": 9,
+      "c": 1,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 119,
+      "r": 9,
+      "c": 2,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 120,
+      "r": 9,
+      "c": 3,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 121,
+      "r": 9,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Связи, объединяющие людей",
+      "arrow": "arrow-d",
+      "targetWord": "УЗЫ"
+    },
+    {
+      "id": 122,
+      "r": 9,
+      "c": 5,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 123,
+      "r": 9,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Дерево, часто растущее по берегам водоёмов",
+      "arrow": "arrow-d",
+      "targetWord": "ИВА"
+    },
+    {
+      "id": 124,
+      "r": 9,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Сетка точек, из которых состоит изображение",
+      "arrow": "arrow-r",
+      "targetWord": "РАСТР"
+    },
+    {
+      "id": 125,
+      "r": 9,
+      "c": 8,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 126,
+      "r": 9,
+      "c": 9,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 127,
+      "r": 9,
+      "c": 10,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 128,
+      "r": 9,
+      "c": 11,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 129,
+      "r": 9,
+      "c": 12,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 130,
+      "r": 10,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Крупный промежуток геологического времени",
+      "arrow": "arrow-d-r",
+      "targetWord": "ЭРА"
+    },
+    {
+      "id": 131,
+      "r": 10,
+      "c": 1,
+      "val": "",
+      "type": "question",
+      "text": "Правдивое изображение жизни в искусстве",
+      "arrow": "arrow-d",
+      "targetWord": "РЕАЛИЗМ"
+    },
+    {
+      "id": 132,
+      "r": 10,
+      "c": 2,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 133,
+      "r": 10,
+      "c": 3,
+      "val": "",
+      "type": "question",
+      "text": "Большой магазин самообслуживания",
+      "arrow": "arrow-r",
+      "targetWord": "УНИВЕРСАМ"
+    },
+    {
+      "id": 134,
+      "r": 10,
+      "c": 4,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 135,
+      "r": 10,
+      "c": 5,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 136,
+      "r": 10,
+      "c": 6,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 137,
+      "r": 10,
+      "c": 7,
+      "val": "В",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 138,
+      "r": 10,
+      "c": 8,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 139,
+      "r": 10,
+      "c": 9,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 140,
+      "r": 10,
+      "c": 10,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 141,
+      "r": 10,
+      "c": 11,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 142,
+      "r": 10,
+      "c": 12,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 143,
+      "r": 11,
+      "c": 0,
+      "val": "Э",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 144,
+      "r": 11,
+      "c": 1,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 145,
+      "r": 11,
+      "c": 2,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 146,
+      "r": 11,
+      "c": 3,
+      "val": "",
+      "type": "question",
+      "text": "Соревнование парусных судов",
+      "arrow": "arrow-d",
+      "targetWord": "РЕГАТА"
+    },
+    {
+      "id": 147,
+      "r": 11,
+      "c": 4,
+      "val": "З",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 148,
+      "r": 11,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Инструмент для сверления породы",
+      "arrow": "arrow-d",
+      "targetWord": "БУР"
+    },
+    {
+      "id": 149,
+      "r": 11,
+      "c": 6,
+      "val": "В",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 150,
+      "r": 11,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Вертикальная памятная плита с надписью",
+      "arrow": "arrow-r",
+      "targetWord": "СТЕЛА"
+    },
+    {
+      "id": 151,
+      "r": 11,
+      "c": 8,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 152,
+      "r": 11,
+      "c": 9,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 153,
+      "r": 11,
+      "c": 10,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 154,
+      "r": 11,
+      "c": 11,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 155,
+      "r": 11,
+      "c": 12,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 156,
+      "r": 12,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Небольшое заведение общественного питания",
+      "arrow": "arrow-d-r",
+      "targetWord": "КАФЕ"
+    },
+    {
+      "id": 157,
+      "r": 12,
+      "c": 1,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 158,
+      "r": 12,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Водное позвоночное животное с жабрами и плавниками",
+      "arrow": "arrow-r",
+      "targetWord": "РЫБА"
+    },
+    {
+      "id": 159,
+      "r": 12,
+      "c": 3,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 160,
+      "r": 12,
+      "c": 4,
+      "val": "Ы",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 161,
+      "r": 12,
+      "c": 5,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 162,
+      "r": 12,
+      "c": 6,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 163,
+      "r": 12,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Предмет одежды, закрывающий тело от талии вниз",
+      "arrow": "arrow-d-r",
+      "targetWord": "ЮБКА"
+    },
+    {
+      "id": 164,
+      "r": 12,
+      "c": 8,
+      "val": "",
+      "type": "question",
+      "text": "Дима, победитель «Евровидения-2008»",
+      "arrow": "arrow-d",
+      "targetWord": "БИЛАН"
+    },
+    {
+      "id": 165,
+      "r": 12,
+      "c": 9,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 166,
+      "r": 12,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Титул настоятеля католического монастыря",
+      "arrow": "arrow-d",
+      "targetWord": "АББАТ"
+    },
+    {
+      "id": 167,
+      "r": 12,
+      "c": 11,
+      "val": "Ь",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 168,
+      "r": 12,
+      "c": 12,
+      "val": "",
+      "type": "question",
+      "text": "Герой-воин у тюркских народов",
+      "arrow": "arrow-d",
+      "targetWord": "БАТЫР"
+    },
+    {
+      "id": 169,
+      "r": 13,
+      "c": 0,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 170,
+      "r": 13,
+      "c": 1,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 171,
+      "r": 13,
+      "c": 2,
+      "val": "Ф",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 172,
+      "r": 13,
+      "c": 3,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 173,
+      "r": 13,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Деталь, ограничивающая движение механизма",
+      "arrow": "arrow-d",
+      "targetWord": "УПОР"
+    },
+    {
+      "id": 174,
+      "r": 13,
+      "c": 5,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 175,
+      "r": 13,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Количество травы, скошенной за один раз",
+      "arrow": "arrow-d",
+      "targetWord": "УКОС"
+    },
+    {
+      "id": 176,
+      "r": 13,
+      "c": 7,
+      "val": "Ю",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 177,
+      "r": 13,
+      "c": 8,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 178,
+      "r": 13,
+      "c": 9,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 179,
+      "r": 13,
+      "c": 10,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 180,
+      "r": 13,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Металлическое покрытие на иконе",
+      "arrow": "arrow-d",
+      "targetWord": "РИЗА"
+    },
+    {
+      "id": 181,
+      "r": 13,
+      "c": 12,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 182,
+      "r": 14,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Автомобиль с открытым грузовым кузовом",
+      "arrow": "arrow-d-r",
+      "targetWord": "ПИКАП"
+    },
+    {
+      "id": 183,
+      "r": 14,
+      "c": 1,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 184,
+      "r": 14,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Духовный наставник в индийской традиции",
+      "arrow": "arrow-r",
+      "targetWord": "ГУРУ"
+    },
+    {
+      "id": 185,
+      "r": 14,
+      "c": 3,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 186,
+      "r": 14,
+      "c": 4,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 187,
+      "r": 14,
+      "c": 5,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 188,
+      "r": 14,
+      "c": 6,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 189,
+      "r": 14,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Другое название жерлянки",
+      "arrow": "arrow-d",
+      "targetWord": "УКА"
+    },
+    {
+      "id": 190,
+      "r": 14,
+      "c": 8,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 191,
+      "r": 14,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Настенный светильник",
+      "arrow": "arrow-r",
+      "targetWord": "БРА"
+    },
+    {
+      "id": 192,
+      "r": 14,
+      "c": 10,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 193,
+      "r": 14,
+      "c": 11,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 194,
+      "r": 14,
+      "c": 12,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 195,
+      "r": 15,
+      "c": 0,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 196,
+      "r": 15,
+      "c": 1,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 197,
+      "r": 15,
+      "c": 2,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 198,
+      "r": 15,
+      "c": 3,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 199,
+      "r": 15,
+      "c": 4,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 200,
+      "r": 15,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Акробатический кувырок",
+      "arrow": "arrow-r",
+      "targetWord": "КУЛЬБИТ"
+    },
+    {
+      "id": 201,
+      "r": 15,
+      "c": 6,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 202,
+      "r": 15,
+      "c": 7,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 203,
+      "r": 15,
+      "c": 8,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 204,
+      "r": 15,
+      "c": 9,
+      "val": "Ь",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 205,
+      "r": 15,
+      "c": 10,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 206,
+      "r": 15,
+      "c": 11,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 207,
+      "r": 15,
+      "c": 12,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 208,
+      "r": 16,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Хозяйственная постройка для хранения зерна",
+      "arrow": "arrow-d-r",
+      "targetWord": "АМБАР"
+    },
+    {
+      "id": 209,
+      "r": 16,
+      "c": 1,
+      "val": "З",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 210,
+      "r": 16,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Ремни для крепления груза к седлу",
+      "arrow": "arrow-r",
+      "targetWord": "ТОРОКА"
+    },
+    {
+      "id": 211,
+      "r": 16,
+      "c": 3,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 212,
+      "r": 16,
+      "c": 4,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 213,
+      "r": 16,
+      "c": 5,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 214,
+      "r": 16,
+      "c": 6,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 215,
+      "r": 16,
+      "c": 7,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 216,
+      "r": 16,
+      "c": 8,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 217,
+      "r": 16,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Начальные сведения в какой-либо области",
+      "arrow": "arrow-r",
+      "targetWord": "АЗЫ"
+    },
+    {
+      "id": 218,
+      "r": 16,
+      "c": 10,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 219,
+      "r": 16,
+      "c": 11,
+      "val": "З",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 220,
+      "r": 16,
+      "c": 12,
+      "val": "Ы",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 221,
+      "r": 17,
+      "c": 0,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 222,
+      "r": 17,
+      "c": 1,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 223,
+      "r": 17,
+      "c": 2,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 224,
+      "r": 17,
+      "c": 3,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 225,
+      "r": 17,
+      "c": 4,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 226,
+      "r": 17,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Работник больницы, помогающий медсёстрам",
+      "arrow": "arrow-r",
+      "targetWord": "САНИТАР"
+    },
+    {
+      "id": 227,
+      "r": 17,
+      "c": 6,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 228,
+      "r": 17,
+      "c": 7,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 229,
+      "r": 17,
+      "c": 8,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 230,
+      "r": 17,
+      "c": 9,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 231,
+      "r": 17,
+      "c": 10,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 232,
+      "r": 17,
+      "c": 11,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 233,
+      "r": 17,
+      "c": 12,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "r1": 0,
+      "c1": 0,
+      "r2": 3,
+      "c2": 3,
+      "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gJcSUNDX1BST0ZJTEUAAQEAAAJMbGNtcwRAAABtbnRyUkdCIFhZWiAH6gALABsADQAeAA9hY3NwQVBQTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9tYAAQAAAADTLWxjbXMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAtkZXNjAAABCAAAADZjcHJ0AAABQAAAAEx3dHB0AAABjAAAABRjaGFkAAABoAAAACxyWFlaAAABzAAAABRiWFlaAAAB4AAAABRnWFlaAAAB9AAAABRyVFJDAAACCAAAACBnVFJDAAACCAAAACBiVFJDAAACCAAAACBjaHJtAAACKAAAACRtbHVjAAAAAAAAAAEAAAAMZW5VUwAAABoAAAAcAHMAUgBHAEIAIABiAHUAaQBsAHQALQBpAG4AAG1sdWMAAAAAAAAAAQAAAAxlblVTAAAAMAAAABwATgBvACAAYwBvAHAAeQByAGkAZwBoAHQALAAgAHUAcwBlACAAZgByAGUAZQBsAHlYWVogAAAAAAAA9tYAAQAAAADTLXNmMzIAAAAAAAEMQgAABd7///MlAAAHkwAA/ZD///uh///9ogAAA9wAAMBuWFlaIAAAAAAAAG+gAAA49QAAA5BYWVogAAAAAAAAJJ8AAA+EAAC2w1hZWiAAAAAAAABilwAAt4cAABjZcGFyYQAAAAAAAwAAAAJmZgAA8qcAAA1ZAAAT0AAACltjaHJtAAAAAAADAAAAAKPXAABUewAATM0AAJmaAAAmZgAAD1z/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAGQAZADASIAAhEBAxEB/8QAHQABAAAHAQEAAAAAAAAAAAAAAAECAwUGBwgECf/EAEoQAAIBAgQDBAQICQsEAwAAAAABAgMEBQYRIQcSMQhBUXETImGBFCMyM5GhsbIVFiRCRFJiwdElJjQ1Q2RydIKSojZUc/CzwtL/xAAcAQEAAwADAQEAAAAAAAAAAAAAAQIDBAUGBwj/xAA2EQEAAgIBAgMFBAgHAAAAAAAAAQIDEQQFMQYSIUFRcZGxE4HB0QcjMjNhYoKhFSJCUtLh8P/aAAwDAQACEQMRAD8A7LAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCUlFNt6JdTSNLtFZcpZyvMHxHDbm3wyjXlRpYnTl6WL0enNKCWqi/Fa+RmHHrNDyxw8vqtCfLd3cXb2+j31ls37kcbW1KNOvKnJKT5mm33nB5HJml/LV7zwv4Yw9Q4eTk8mJ1M+Wup127z9I+bv/C7+yxOwo3+H3VG6ta8VOlWpTUoTj4prqek474X5rx3JF27jBZu6w6c+a7wupPSFTxlT/Un7Vs+9M6qyZmfCM2YFRxfB7j0tCfqzjJaTpTXWE4/myXh71qjbDnjL6e10HWuhZumX3+1Se0/hPun6+xegAch0QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUryvC2tKtxUaUKUHOXklqJTETM6hzF2oseli2ebLL1GetGyjzVEntzM1TjNtK0xNzUWoTipL2prVMuON39XG854nirblVurp0qPf1emxsfidkSv8AiTYYvQgnO1pKnX23UfzZeSbafnqedibZb2u/QGP7Ho/F4vCvOtxr+qfWf7+jWmD3bpVIzjJJoy/K2bLvJuY4Y9hHNO2r6RxCz10hcQ/dNdVL3PZs1tCdSjUcJpxlF6NPZpl2tbtShyt6rQtTJqdxK3O6fjz0mt43WfSYdvZbxmwx/BbXF8MrqvaXMFOnNdfamu5p6pruaLicx9mzOVTBs3PKl3V/k7FZOVtq9qVylrovZNLTzS8Tpw7rBljLTb4j1npdum8qcM+sd4n3x/70kABs6oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDeM+L/gXhxi92paTlRdOHnIzI0r2scQdLKdhhsZNfCbnmml+qjDlX8mK0u68OcSOX1TBhntNo38I9Z+jSHC3DXiOarKi1rG3XpZv9t7nS+aL+1w3K9dXChKkqLjKMlqmtNGmaP7PtBTvLq+klrKpt5IvvaAzC6GCfAaVTSVX1dmdVgtGLDNn0/r/ABr9T65j4sdq6/OWkr3ELG6uq1GrB0uWpL0FZPX1ddoz8dPH6SmlUpQjLXnhLpKO6LDXeqPL8Lr0VKFOpJRl1XidVi5G+73vJ41MfpVsPLkL6li+H4hRhUpytrujVhUa00aqRa0O6o9DgfKWKXtzY20Lm4qVIwuE480tdk1ovI7ysKnprGhVX59OMvpSPQdPn0nT4x48iftcUzH+6PorgA7F4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADnXta3DleWFJPalQcve9Top9DmjtUzc8blH9ShBHB6hP6mXsvAdPN1rHPuify/FY+BlxGhhNXfR8zZiPGjFJXuPqkpNxpIuPC26dvh9ZN6a6swjONw7nG7mo3r62h0me2sGn2Xg8KJ6zlzz7FgrPY8NVNyPdU37jyT3kdfi7u35nqyjJ7caEE+vPqvpO9sp1fTZYwurrrzWdJ/wDBHA+WW1QT9p3Xw3rK4yFgdZPVSsqX3T0nTp9ZfGfHtPTHb+MsgAB2r5uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD6HM/aWj6TMd1FrX4uC+pHTDObO0WtczXX+GP2I4HUf3P3vaeA511aJ/hP1hrPKPNRsJ6d8WYZjjlK/rSfXnZnWXofkm3enqYPj0eXEK8f2joeR649Pu3Atvk5JWurseOenMeyrvqeOb3OJh7w15jJMu7W68ztvgpN1OFmASb1/JdPolJfuOI8CaVv7dTtbgQ9eEuX340Jf/ACSPQ9O/bn4Pj/jyP1FJ/m/CWbgA7d8wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB9DnDtER/nNcv8AYh9iPP2seJGYcLuLrJuH1sVwalVpUqkMVwycXV3TcoSTaai/GLT280aIwrOOPV8HtsLu6l9jHwakqUbiVrVqTaXi0m37zg9QracXpEz8Hs/BE48fUftMuStYiP8AVOt+sM8y+vyReTMGzItMUrr2l3wrNNKyoKF3aVqei6yi4fVJIxjHcZsq93Ouq1OEZP8AOqR/idHliZprU/J9s4PKwUz3vOSup/mj83mqbJ+R4KstGyW4xexX6TRflUX8S118Zs3NqNaEn4KWpxsGDJM9pZ9Q6vw6R+8j5wzDB63Lb9TuHgO0+EWW2u+z1/5SPn7huIXVWny2the3DfRUqE5a/QjaPCHitmrh9f3NG+vMZxS3uYRhaYJWo8lvaPVetzz9ZbJ+rFJb6tnoODhvW0zMex8m8Yc/j8rDWuK8TPm36fCXdIKGH15XNjb3E4ejlVpRm4668raT01K52b56AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOS+17STzrztdbaH2HO1g69G/VS2rVqE4vVSpVHBr3o6P7Xv/V8f8rE56w6mvTyfXRmtHIjtDIsUzVm+3wxRpZoxmMdNEvhlR/azWOYsaxjEKsniOKXV0/GrLV/YZ/jsf5MXkawxnarPQ0v6K2lZLqKc3Jb+ZQjrrtJryZXrb6lNIwlnL2YfOpGpHSpUW/67Nn5Lbq4haRnu3Uj18zWNivjY+ZtDIEebG7GL76sPtRerSkvpTha5cNtY+FGC/wCKPQUrJaWlFeFOP2FUyYgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADlTter+dlJ6fosdfrOfcJWtzJd+p0L2uvWzVBf3WJzxgr1u2vab43Ir2XPH1y4d7jVmM71Z6eJtnMK0w9+RqfGmvSz8y+RSyy1F1KRVqdSn36mEqPbYfOx8zaPD3+v8PXT46P2o1hhq1rRNo8Pf8AqPDY+NeH3kXq0o+lFqtLakv2F9hUJKC0owX7K+wnMWIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5Y7XC/nQnr+jROecDj+VuXtOiO1u9czJeFrE54wLX4U17dTkY+zkV7LxmPbDW/Yajxn56fmbdzLp+DXt3Go8XXxsvMnIpbus1REiW5UqEm+viYqPdhfz8fM2pw3jzZqwteNxT+8jVmF/PxNscMI65wwhf3mn95F6r0fSKG0Ir2ESEehExZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADljtbP+dD2/RYnPWCL8qenidBdrZ/zsktf0aJz9ga/K3r4nIxt69l4zLqsNfkajxbX0szbuZmvwY17DUmL/PTLZFbd1mmSFWZT9hirD3YUvyiPmjb3CiCed8GjJ/pdL76NSYUta8fM2/wiinnnBdf+7pfeRaOy1H0YQAMWQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5T7Wstc3tf3eP2GgsA0letPx6m+e1rtnSb8baH2GhcB2u2/acinZvHZeMz7Ya/I1Hi3z0jbua/wCrtfFGosU+dl5k3Vt3WmotymluVZ9SRdTJRcMJ+fivabh4OrXPmCR03d3S+8jT2FL46Pmbo4Jx5uIWBf5ul95Fo7SvV9DkAgYsgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACWrOFOnKpN6RitW33Acodrpv8c3/AJaH2GhsEf5S/M3V2nsWsMazKr3Da8K9F0VDmXVSi3GUWu5pp7Gl8Gjpcaabm+KYmNw5M0mk6tGphdMyaPDX7EamxbVVZP2m1MxVG7NxXRo1ZjC+Nn5lsjOyzz6kq6k09tSnqZbUXPCvn4eZuvgVFPiNgS3/AKXT+8jSeE/Px08TdXBCvRtM+YPdXNWFKjSuITqTm9Ixinq234aEx2lekTPZ9DAeXCcQs8Vw23xGwrxr2txTVSlUj0lFrVP6Geoyids5iazqQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaj4w5xlg2L1bZ12o0bdSp0tG4VJvrGeninotfdubcOeeMsKqz/e80YqM403HbquVHX9SyWx4d1970nhXi4uTzvLljcREz9GnMbw3LuZa1XE7LErqwva1T42jUqJPX267S8+pLh3DrF3FztcSsq0U1tXpSh5etHVGT1MEsbyvz1aFOTfWMo6xMowOhZ2VONJUKtOOi0dC4kk2um0uZHScTl8jHOotqH0Pq/TeBmruMe7fdv5+m2pMzZDzHRpuFW3sNe7lvorXy5tNTV2OZHzJCrL8ihJN/m3FN/vOos241RqRhSu6F5VhT1UVz0+VfQka1x6v6WvzWvpqUNPkTUWb8jrefH6VmJ+5w+m+C+JzNfa1tX4TGvxaKqZLzJrp8AivOvD+IpZIx+bSlTtKX+O4X7jad0qk5aynJeSRQVNcycpzlr3c2n2HH/x3kT7vlP5u8j9GnTI9fNef6o/4sMwzImIQkpV8UsaKXXkjOo/sSM1p5Rw3D8Pt72/xq4r0ZqMnTdJU6ct5LTRNuW8eh6LOpTTUIWlNvXfmbepkWGXda4pyo3NpauMKfxUp0FJweu2nNrptqTHVM+X0tb5RpnfwhwODMXx07e+d/wDTfHA7P9HELfDsMhWqOvUuPQQtmtZSpqKbrT7o766abaJJG9TlDgByUeIdnpGMF6SS2Wmuup1ejvuBktfFuz5f4o4mLjc3y4u0xv8AuAA5rzgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcv9py9vMK4hfC7SfLzWtPmjJaxnpr1Xu69TqA5f7WUF+NUJaLe1h+8iaVvHltG4b8fNkw38+OdTHua0wziFF1VC9wtpa7yoVf3S/iZjhuccAdPmlWu6XsqUP4NmmbOlzV9O9GX2NBO33W5xrdJ48+sRMO/wAfibnRGrTFvjH5aZTjWPYBdKUVitvGT6c+sftRhl7iWEOo1+FrF6d/p4lmzVQSg3ojW2LbTklucLL0HFad+eXd8Xx7yuNGoxRP3y2RdYjhTl/WlgvOvH+J5p4rgVJv02M4attUlWU3/wAdTUVd+s9yh39Sleg4o72lyMv6SebaNVxVj75bijm3LFtvG+9K+vxVCUvdq0iEs/2fPKNjY1avNFLmqtQX0LVmpaT6F2w35S3OXi6Tx6e+XTcnxn1Lke2K/CPz26H7PeJ3eL8TMIjWmoUncxk6VPVJ6b79738Tt44h7JVpKvxGsKqWkabcnq/BM7e1OfFK0jVY1DzHK5GXkX8+W25AAHGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADmXtYwf4x0ZaPe1jv9J00c49q+KeK2z0/R19rJr3Wr3c62K1ul16mbW0IuzU+kl4GF2aSu9ejRmtpNO1S06I5LSjFM16eilsavxlpVJGz83SXJJdDVmNSalLoUurMrDcS3e5RTJ6271KXeZqPVS7i6YfNc6RaaWvKj021Xkn1C8N68JcyVctYHjmL2dd295b4bXlb1Y6awqODUZLXwe5j9txWzvdV1Wu83Y3Wn4yvqn2J6GATx+rRwi4sqc2o148ktH3Frtrhw0epKdumsjceM4YTWh8IxapiFHbWldv0ia83uvpOi8gcZ8r5lp06V5UWFXktFy1pfFyfsl3e8+dtpiMoNesZHhGYa1FrlquPvImqdVl9O6c4VIRnTlGcZLVSi9U0THD3DjjVmHLkqdKneOtbJ6OhU9aGnl3e7Q6V4f8AGXK+ZadOjdV4YdeyXyKkvUk/Y/4ldKTSYbMBLTnCpBTpyjOMlqnF6pkxCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABzn2rWli1qn/ANun9bOjDnHtYNLGLPb9GW/vZNe61e7nqgtLrZ6vUyu0a+CL1tHpojEaEl8K8pGV2so/B/V0eq6HJWoxXOUmqcjVWLzcqsvM2hnSWlOW6NVYk9asvMzuiVtqFPvJ6hIupSFFeL0iUZVWpbMqvameCrL1noxtZVVRzuIR12bLioPRFptZKN3Tk+iZcat2ntEQQqczi9NStRuHFrctrrtvcjGqyVmR2mJThp6zL/hmP1qcouNVr3mBwqtHqo3Mo94InTo3hxxpzJlydOnSv51rZdaNV88H7n09x0lkHjflbMMKdHEKiwy6lovXetNvz7vefPG0xCUGvW095f8AC8cqUn6tRrXwZE1WmIs+oNGrSrUo1aVSFSnNaxlF6pr2MnOEeG3F7MWWKsVZ3852+vrUKr56cvc+nuOlsgcb8u4/Tp0sV/ky5loud70pPz/N95WY0pNJjs2wCS3rUbijGtQqwq05LWM4STTXsaJyFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAObu1n/Xlmtetp+9nSJzP2vW4Ziw17pStOv+pkx3TVzvbzfwta+Jl9jL8n9uhhcW1daJ95l1i/yZJdNDaFonTF87y9SSbXQ1ZiD+Nk/abNzrJaS+s1jffOMrdEvBU31JI/KKk1uQgtZIoqjUelM8E/lMuFfaBbpPdhJD5aZVbXRFDXdaEeYJVUVI9ChGXvK1N6kkK8ETx1I0op956IUeZPb6C0QlJBtLUr0riUdN/MntrKtXqRpUaU6lSbUYxim3Jt6JJd710Lpi2Bywa0da9koz55UtYvXmqL5VOn4uP50vkxey1ZPlX8unmo4q6DS0cpLuRdLHNV7Qa5Lqlb+Wsn9SZitGhVuKukI6/sxe0V7X+9nrhbUYLSpWcn+rTW30shEbbdyRxuzllqUVhWZoRpa70Li2lKlL3NP6tDoPhl2oMOxGrSs87YfSw/naisSspupb6/tx3lDz38kcS0oUtkozX+rU99nKdGanSqOEvFf+7iYiUzXfd9VrS5t7u1pXVrWp16FWKnTqU5KUZxe6aa2aKpxx2RuK9fB8bo5Kxm4bwq/qclo5y2ta8nso+EJvbTuk011Z2OZzGmUxqQAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADmntiPlxnCdVs7V7/AOpnSxzR2yP63wj/ACsvvMmO6Yc10pa3m/iZhYfMLR9xhtHT4XvtuZhh7XwZeRtCWJ51e0tDW158t+ZsfOu/Ma3vPnH5lLoeORGmtwxHqVEtz8gtknuy53K9Qtc+rIkSt7kURpwc5aLrpqRcWnutBCEUVqPXqUUVaT3LLQuNstXppt5lytYa6KK6voWqg2n3GUZJw/8ADOYrHDfSKl8IrKEqr6U49ZzfsjFOXuL1WiNtn8McvWOF4FWzPjVadnShbTuZ3FP5y1s4y5JVKev9vWqfEUfB+kn+YjVeacWuM0Y9UxCtb0bG2hBUrWzor4qyt47QpQXgl1fWTbb3ZsjjfjsI4ThuWrGm7encxpYpeUl+ZTcOSxt3/wCOhpNr9etJ9TVtWHo6ao9/Wfn4e4T6r6UJyXL6OlHkpJ9O+XtfiyEY6kVErUYasbTCehT72e2nBdCWjT9h6oQ9gFTDqtS3uoTpzcKlNqUJJ7rT+B9JeFeYfxq4eYHj0nrVu7SEq3/kXqz/AOSZ82uXlqQl+1p9Ox3T2PbmpccFbSE3qre9uKUfLm5vtkyllMnZuIAFGQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcydsyo1jOER/usvvs6bOae2LGMsWwptdLSWj/1MmO6Ycz0v6Un7TLcPk/gvuMSo73OntMqsp/EJew2gYvnN6xl7DXN78t+ZsPN/SWm5ry++W/MpfuPFIR6kJCBURuN4Fqqr1i7Vd4lrrpqTIlC5ZTto3WK+iktV6KbK2MYf6CpLRPQ8mX5XVPEPSWjSqQg3utmttUXy6vKd7TcK0HRr98X0fkIlpWNwxiUXFk1N6Fa6puM2igupKsxp66MtDO+FNONbFbjnenPSjaprrFVpqnJ/wCx1DX9JvVGfcMavovTz71XptPyhV/eXqvXuqZqxCWOZtxHF6q/pN1Oqo90YJ+rFexRUV7iyVYuUnJvdsuCjvP/AA/wPNUhqy0tHj5N+h6KFPoTRp79D00aei6FUKlGGncemmu8khHTuK0V4gS1FvBeM4r6zunsjWU7Tgph9Sa0+FXNxXXk6jivunDdKnUub+hb0IOdRy9WK6uT2ive2fSLh3gUcs5GwXAElzWNlTpT075pes/9zZSyl59F/ABVkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHM3bGnpjWFQ13dnL77OmWct9suUlmjCklt8B/8AvIQmHOMHpdeG5lOHy0oe4xTpc6+0yCzqJUtmbVFjza1yzXV+Jr6+2mzOs0VeZeZgl89Zsi/dDwyewgQkQTepQVJ/JPBcR3Pb1RJKk5BLZ3ZVy7l7Med8XscyOcbeOD1J0pQnyuNT0lNJ79dtdj18SuH9nhl9VjYX1O6oKTcZaaSSMByVilbAsTrXFB6SqUHTflqn+4yGWYLnEKmjjKWvtMLxfzf5ZcrFNIpqzErvCbim9FJVEvbuijRwupUlpo0/A2jg2WniyWtvLmfsLlccN8Qox9LRpVdPLUvWbe1FqV9jV1vgNSS6GR5cw+rhtOrOS9Rzpy+htfZJmTUcLucPmoXlrUcF+dGO6MqssBt8UwatC3cZekg0mu592vgaxZXy6arnT5K04d+8SjKnr4Htv6dSjdTp1ouFWEuSpFrdSRQ2132bL7RNtKCp6dxUhHRpFeKTCjFMhO0sI7k1SpGnFt7abskq1Y01zNoumRcrY3nfNFrgWC2rrXNeWu69SlFdak33RX/u7SIVmW0eyLkWrmniFDHb2g3huDSjc1HJbSrf2VP3fLfl7TuKJivC/JeF5CydaZewxc6pLnr15LSVxVfyqkvPuXckl3GVRKTO2UztEAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH0NSdobhpd55wyhfYNUprFbODjGlUfLGvBvXl17pJ9NdtzbbKNTqB848x4DjGX8TnZY3ht3h9xF6clem46+T6PzQoT5aOmmmx9DsVwzD8UtpWuJ2Fre0H1p3FKNSP0NGvsc4GcN8UlKccEnh05dZWNxKkv8AbvH6i8X0lwnmCcpapN6GG3qakzubGuyxle71dnmbGbXXoqlOlVS+pGJ4h2PYVJt22eml3elw7+EyJtscbTT1EIybOu12Nq7l6+e6CX7OGy//AGXKw7HeDwkne53vqi71RsYQ+tyZGzTjqFJ9SvToynKMKcHKctlGK1b9x3Tg3ZW4a2MoyvKmMYk13VrlQi/dBL7TYmWeF2RctpfgbLWHWs1/aKlzT/3S1Y2n0cHZL4P5vzDWhXlhle0tn0lVi4tryN6ZN4ERsoQldJSkuux1JDDLamtIUoLyRMrSmukUvcQnz+5qrAuHdjYcvLRjqvYZVTy/beiVOVCDX+EyxW8V3L6CKopMKzaWCX+RMJu4NVLSm9fYY3e8Kbak3Xw2pO1reMOj813m4VSRMqa005QmLzDjjizwxxiVaeJW9mpXcVpV9GtI3CXf+zL6maUuaVS3rzt7ilOnUg9JU5x5ZR80fSm7wujcpqdJNPxRgWc+DGV80xbvrOnGp3VIx0kvJomJmFvNE93BjrOO0Zr/AFIpzuJv8+C8lqddvsl5Uq1+epmLGacNfkU+X7XqZVlfs0cMcFuKdzUsr7FK0Gmne3LnHVfspJE+Y3DlfhTwlzdxDvadTDrSVrhil8bid3FxoxXfyLrN+yPvaO2+EvDbLvDnA/gGC0ZVbmro7u+rJemuJLx/Viu6K2Xte5mFlZW9pQhRt6MKdOEeWMYrRJLuPSkiJnakzsSJ0QSIkIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfQp1FsVGSS7wKQYZBtASyZKTPclAhoOVEQBDlQ5URAEOVDlREAS8iI8qIgCHKvAiCIAmRBImS0AiTxZKkTJATEUQC6gToEF1IgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJH1JyWXUCnNEjRVfQpsCTQgydkrAlAAAAAAAAAAAmRKTRAmS2J0iVdETxYEUiIAALqCKAiRIIiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAhIiQYEvcSSROStASMkfUqPqSNASkCLIAAAAAI6AQBHQiogSk0UTcqJlECBGI5SbQATIgRAExKupMAREIAAAAAAAAAAAB/9k=",
+      "text": "Что это за косметическое средство?",
+      "arrowOriginId": 40,
+      "arrowDir": "arrow-d"
+    }
+  ]
+}
