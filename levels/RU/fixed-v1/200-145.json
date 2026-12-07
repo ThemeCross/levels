@@ -1,0 +1,2183 @@
+{
+  "type": "scanword_project",
+  "version": 2,
+  "language": "ru",
+  "cols": 18,
+  "rows": 12,
+  "difficulty": "medium",
+  "cells": [
+    {
+      "id": 0,
+      "r": 0,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 1,
+      "r": 0,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 2,
+      "r": 0,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 3,
+      "r": 0,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 4,
+      "r": 0,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Пьеса с серьёзным конфликтом",
+      "arrow": "arrow-d",
+      "targetWord": "ДРАМА"
+    },
+    {
+      "id": 5,
+      "r": 0,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Тропическая пальма с гибкими стеблями",
+      "arrow": "arrow-r-d",
+      "targetWord": "РОТАНГ"
+    },
+    {
+      "id": 6,
+      "r": 0,
+      "c": 6,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 7,
+      "r": 0,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Певица, исполнившая песню «Ворона»",
+      "arrow": "arrow-d",
+      "targetWord": "ЛИНДА"
+    },
+    {
+      "id": 8,
+      "r": 0,
+      "c": 8,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 9,
+      "r": 0,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Брэд, актёр фильма «Бойцовский клуб»",
+      "arrow": "arrow-l-d",
+      "targetWord": "ПИТТ"
+    },
+    {
+      "id": 10,
+      "r": 0,
+      "c": 10,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 11,
+      "r": 0,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Подвесная доска, заменяющая колокол",
+      "arrow": "arrow-l-d",
+      "targetWord": "БИЛО"
+    },
+    {
+      "id": 12,
+      "r": 0,
+      "c": 12,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 13,
+      "r": 0,
+      "c": 13,
+      "val": "",
+      "type": "question",
+      "text": "Передний конец ствола огнестрельного оружия",
+      "arrow": "arrow-l-d",
+      "targetWord": "ДУЛО"
+    },
+    {
+      "id": 14,
+      "r": 0,
+      "c": 14,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 15,
+      "r": 0,
+      "c": 15,
+      "val": "",
+      "type": "question",
+      "text": "Деталь саней, скользящая по снегу",
+      "arrow": "arrow-l-d",
+      "targetWord": "ПОЛОЗ"
+    },
+    {
+      "id": 16,
+      "r": 0,
+      "c": 16,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 17,
+      "r": 0,
+      "c": 17,
+      "val": "",
+      "type": "question",
+      "text": "Передача звука на расстояние с помощью радиоволн",
+      "arrow": "arrow-l-d",
+      "targetWord": "РАДИО"
+    },
+    {
+      "id": 18,
+      "r": 1,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 19,
+      "r": 1,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 20,
+      "r": 1,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 21,
+      "r": 1,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "Кто на фотографии?",
+      "arrow": "arrow-r",
+      "targetWord": "ДЖОЛИ"
+    },
+    {
+      "id": 22,
+      "r": 1,
+      "c": 4,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 23,
+      "r": 1,
+      "c": 5,
+      "val": "Ж",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 24,
+      "r": 1,
+      "c": 6,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 25,
+      "r": 1,
+      "c": 7,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 26,
+      "r": 1,
+      "c": 8,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 27,
+      "r": 1,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Опыт, из которого делают выводы",
+      "arrow": "arrow-d",
+      "targetWord": "УРОК"
+    },
+    {
+      "id": 28,
+      "r": 1,
+      "c": 10,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 29,
+      "r": 1,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Собранные плоды сельскохозяйственных культур",
+      "arrow": "arrow-r",
+      "targetWord": "УРОЖАЙ"
+    },
+    {
+      "id": 30,
+      "r": 1,
+      "c": 12,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 31,
+      "r": 1,
+      "c": 13,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 32,
+      "r": 1,
+      "c": 14,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 33,
+      "r": 1,
+      "c": 15,
+      "val": "Ж",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 34,
+      "r": 1,
+      "c": 16,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 35,
+      "r": 1,
+      "c": 17,
+      "val": "Й",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 36,
+      "r": 2,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 37,
+      "r": 2,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 38,
+      "r": 2,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 39,
+      "r": 2,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 40,
+      "r": 2,
+      "c": 4,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 41,
+      "r": 2,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Графский или княжеский сан",
+      "arrow": "arrow-r",
+      "targetWord": "ТИТУЛ"
+    },
+    {
+      "id": 42,
+      "r": 2,
+      "c": 6,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 43,
+      "r": 2,
+      "c": 7,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 44,
+      "r": 2,
+      "c": 8,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 45,
+      "r": 2,
+      "c": 9,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 46,
+      "r": 2,
+      "c": 10,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 47,
+      "r": 2,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Группа сортов винограда из Бургундии",
+      "arrow": "arrow-d",
+      "targetWord": "ПИНО"
+    },
+    {
+      "id": 48,
+      "r": 2,
+      "c": 12,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 49,
+      "r": 2,
+      "c": 13,
+      "val": "",
+      "type": "question",
+      "text": "Рыжая хищница с пушистым хвостом",
+      "arrow": "arrow-d",
+      "targetWord": "ЛИСА"
+    },
+    {
+      "id": 50,
+      "r": 2,
+      "c": 14,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 51,
+      "r": 2,
+      "c": 15,
+      "val": "",
+      "type": "question",
+      "text": "Мелкие кровососущие летающие насекомые",
+      "arrow": "arrow-d",
+      "targetWord": "ГНУС"
+    },
+    {
+      "id": 52,
+      "r": 2,
+      "c": 16,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 53,
+      "r": 2,
+      "c": 17,
+      "val": "",
+      "type": "question",
+      "text": "Предводитель аргонавтов",
+      "arrow": "arrow-d",
+      "targetWord": "ЯСОН"
+    },
+    {
+      "id": 54,
+      "r": 3,
+      "c": 0,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 55,
+      "r": 3,
+      "c": 1,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 56,
+      "r": 3,
+      "c": 2,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 57,
+      "r": 3,
+      "c": 3,
+      "val": "",
+      "type": "image-part",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 58,
+      "r": 3,
+      "c": 4,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 59,
+      "r": 3,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Наука о человеке",
+      "arrow": "arrow-r",
+      "targetWord": "АНТРОПОЛОГИЯ"
+    },
+    {
+      "id": 60,
+      "r": 3,
+      "c": 6,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 61,
+      "r": 3,
+      "c": 7,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 62,
+      "r": 3,
+      "c": 8,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 63,
+      "r": 3,
+      "c": 9,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 64,
+      "r": 3,
+      "c": 10,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 65,
+      "r": 3,
+      "c": 11,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 66,
+      "r": 3,
+      "c": 12,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 67,
+      "r": 3,
+      "c": 13,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 68,
+      "r": 3,
+      "c": 14,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 69,
+      "r": 3,
+      "c": 15,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 70,
+      "r": 3,
+      "c": 16,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 71,
+      "r": 3,
+      "c": 17,
+      "val": "Я",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 72,
+      "r": 4,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Отверстие печи для выпуска расплава",
+      "arrow": "arrow-d-r",
+      "targetWord": "ЛЁТКА"
+    },
+    {
+      "id": 73,
+      "r": 4,
+      "c": 1,
+      "val": "",
+      "type": "question",
+      "text": "Сиденье со спинкой для одного человека",
+      "arrow": "arrow-r-d",
+      "targetWord": "СТУЛ"
+    },
+    {
+      "id": 74,
+      "r": 4,
+      "c": 2,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 75,
+      "r": 4,
+      "c": 3,
+      "val": "",
+      "type": "question",
+      "text": "Французская газета «Ле …»",
+      "arrow": "arrow-r",
+      "targetWord": "МОНД"
+    },
+    {
+      "id": 76,
+      "r": 4,
+      "c": 4,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 77,
+      "r": 4,
+      "c": 5,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 78,
+      "r": 4,
+      "c": 6,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 79,
+      "r": 4,
+      "c": 7,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 80,
+      "r": 4,
+      "c": 8,
+      "val": "",
+      "type": "question",
+      "text": "Место, где растут деревья и собирают грибы",
+      "arrow": "arrow-d",
+      "targetWord": "ЛЕС"
+    },
+    {
+      "id": 81,
+      "r": 4,
+      "c": 9,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 82,
+      "r": 4,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Личное наименование человека",
+      "arrow": "arrow-d",
+      "targetWord": "ИМЯ"
+    },
+    {
+      "id": 83,
+      "r": 4,
+      "c": 11,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 84,
+      "r": 4,
+      "c": 12,
+      "val": "",
+      "type": "question",
+      "text": "Ухудшение состояния деталей при эксплуатации",
+      "arrow": "arrow-r",
+      "targetWord": "ИЗНОС"
+    },
+    {
+      "id": 85,
+      "r": 4,
+      "c": 13,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 86,
+      "r": 4,
+      "c": 14,
+      "val": "З",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 87,
+      "r": 4,
+      "c": 15,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 88,
+      "r": 4,
+      "c": 16,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 89,
+      "r": 4,
+      "c": 17,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 90,
+      "r": 5,
+      "c": 0,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 91,
+      "r": 5,
+      "c": 1,
+      "val": "Ё",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 92,
+      "r": 5,
+      "c": 2,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 93,
+      "r": 5,
+      "c": 3,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 94,
+      "r": 5,
+      "c": 4,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 95,
+      "r": 5,
+      "c": 5,
+      "val": "",
+      "type": "question",
+      "text": "Юморист Максим …",
+      "arrow": "arrow-r",
+      "targetWord": "ГАЛКИН"
+    },
+    {
+      "id": 96,
+      "r": 5,
+      "c": 6,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 97,
+      "r": 5,
+      "c": 7,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 98,
+      "r": 5,
+      "c": 8,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 99,
+      "r": 5,
+      "c": 9,
+      "val": "К",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 100,
+      "r": 5,
+      "c": 10,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 101,
+      "r": 5,
+      "c": 11,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 102,
+      "r": 5,
+      "c": 12,
+      "val": "",
+      "type": "question",
+      "text": "Актриса Ванесса …",
+      "arrow": "arrow-d",
+      "targetWord": "ПАРАДИ"
+    },
+    {
+      "id": 103,
+      "r": 5,
+      "c": 13,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 104,
+      "r": 5,
+      "c": 14,
+      "val": "",
+      "type": "question",
+      "text": "Повозка на полозьях",
+      "arrow": "arrow-d",
+      "targetWord": "САНИ"
+    },
+    {
+      "id": 105,
+      "r": 5,
+      "c": 15,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 106,
+      "r": 5,
+      "c": 16,
+      "val": "",
+      "type": "question",
+      "text": "Вещество для производства красителей",
+      "arrow": "arrow-d",
+      "targetWord": "АНИЛИН"
+    },
+    {
+      "id": 107,
+      "r": 5,
+      "c": 17,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 108,
+      "r": 6,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Колючий орган защиты осы",
+      "arrow": "arrow-d-r",
+      "targetWord": "ЖАЛО"
+    },
+    {
+      "id": 109,
+      "r": 6,
+      "c": 1,
+      "val": "",
+      "type": "question",
+      "text": "Грызун, известный как горбатый заяц",
+      "arrow": "arrow-d",
+      "targetWord": "АГУТИ"
+    },
+    {
+      "id": 110,
+      "r": 6,
+      "c": 2,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 111,
+      "r": 6,
+      "c": 3,
+      "val": "",
+      "type": "question",
+      "text": "Скопление обломков породы на склоне",
+      "arrow": "arrow-d",
+      "targetWord": "ОСЫПЬ"
+    },
+    {
+      "id": 112,
+      "r": 6,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Средство усмирить кого-либо",
+      "arrow": "arrow-r-d",
+      "targetWord": "УПРАВА"
+    },
+    {
+      "id": 113,
+      "r": 6,
+      "c": 5,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 114,
+      "r": 6,
+      "c": 6,
+      "val": "",
+      "type": "question",
+      "text": "Залив в устье реки",
+      "arrow": "arrow-d",
+      "targetWord": "ЛИМАН"
+    },
+    {
+      "id": 115,
+      "r": 6,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Старинное название буквы И",
+      "arrow": "arrow-d",
+      "targetWord": "ИЖЕ"
+    },
+    {
+      "id": 116,
+      "r": 6,
+      "c": 8,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 117,
+      "r": 6,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Писатель Ги де …",
+      "arrow": "arrow-r",
+      "targetWord": "МОПАССАН"
+    },
+    {
+      "id": 118,
+      "r": 6,
+      "c": 10,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 119,
+      "r": 6,
+      "c": 11,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 120,
+      "r": 6,
+      "c": 12,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 121,
+      "r": 6,
+      "c": 13,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 122,
+      "r": 6,
+      "c": 14,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 123,
+      "r": 6,
+      "c": 15,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 124,
+      "r": 6,
+      "c": 16,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 125,
+      "r": 6,
+      "c": 17,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 126,
+      "r": 7,
+      "c": 0,
+      "val": "Ж",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 127,
+      "r": 7,
+      "c": 1,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 128,
+      "r": 7,
+      "c": 2,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 129,
+      "r": 7,
+      "c": 3,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 130,
+      "r": 7,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Хлопчатобумажная ткань с бархатистым ворсом",
+      "arrow": "arrow-r",
+      "targetWord": "ПЛИС"
+    },
+    {
+      "id": 131,
+      "r": 7,
+      "c": 5,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 132,
+      "r": 7,
+      "c": 6,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 133,
+      "r": 7,
+      "c": 7,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 134,
+      "r": 7,
+      "c": 8,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 135,
+      "r": 7,
+      "c": 9,
+      "val": "",
+      "type": "question",
+      "text": "Мясо или рыба без костей",
+      "arrow": "arrow-d",
+      "targetWord": "ФИЛЕ"
+    },
+    {
+      "id": 136,
+      "r": 7,
+      "c": 10,
+      "val": "Я",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 137,
+      "r": 7,
+      "c": 11,
+      "val": "",
+      "type": "question",
+      "text": "Чёрная птица с белёсым основанием клюва",
+      "arrow": "arrow-d",
+      "targetWord": "ГРАЧ"
+    },
+    {
+      "id": 138,
+      "r": 7,
+      "c": 12,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 139,
+      "r": 7,
+      "c": 13,
+      "val": "",
+      "type": "question",
+      "text": "Один из Карамазовых",
+      "arrow": "arrow-d",
+      "targetWord": "ИВАН"
+    },
+    {
+      "id": 140,
+      "r": 7,
+      "c": 14,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 141,
+      "r": 7,
+      "c": 15,
+      "val": "",
+      "type": "question",
+      "text": "Нижняя часть распашной одежды",
+      "arrow": "arrow-d",
+      "targetWord": "ПОЛА"
+    },
+    {
+      "id": 142,
+      "r": 7,
+      "c": 16,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 143,
+      "r": 7,
+      "c": 17,
+      "val": "",
+      "type": "question",
+      "text": "Приспособление для просеивания муки",
+      "arrow": "arrow-d",
+      "targetWord": "СИТО"
+    },
+    {
+      "id": 144,
+      "r": 8,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Зажимные части тисков",
+      "arrow": "arrow-d-r",
+      "targetWord": "ГУБЫ"
+    },
+    {
+      "id": 145,
+      "r": 8,
+      "c": 1,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 146,
+      "r": 8,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Быстрая птица с длинными узкими крыльями",
+      "arrow": "arrow-r",
+      "targetWord": "СТРИЖ"
+    },
+    {
+      "id": 147,
+      "r": 8,
+      "c": 3,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 148,
+      "r": 8,
+      "c": 4,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 149,
+      "r": 8,
+      "c": 5,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 150,
+      "r": 8,
+      "c": 6,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 151,
+      "r": 8,
+      "c": 7,
+      "val": "Ж",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 152,
+      "r": 8,
+      "c": 8,
+      "val": "",
+      "type": "question",
+      "text": "Король в трагедии У. Шекспира",
+      "arrow": "arrow-d",
+      "targetWord": "ЛИР"
+    },
+    {
+      "id": 153,
+      "r": 8,
+      "c": 9,
+      "val": "Ф",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 154,
+      "r": 8,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Международная экологическая организация",
+      "arrow": "arrow-r",
+      "targetWord": "ГРИНПИС"
+    },
+    {
+      "id": 155,
+      "r": 8,
+      "c": 11,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 156,
+      "r": 8,
+      "c": 12,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 157,
+      "r": 8,
+      "c": 13,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 158,
+      "r": 8,
+      "c": 14,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 159,
+      "r": 8,
+      "c": 15,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 160,
+      "r": 8,
+      "c": 16,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 161,
+      "r": 8,
+      "c": 17,
+      "val": "С",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 162,
+      "r": 9,
+      "c": 0,
+      "val": "Г",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 163,
+      "r": 9,
+      "c": 1,
+      "val": "У",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 164,
+      "r": 9,
+      "c": 2,
+      "val": "Б",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 165,
+      "r": 9,
+      "c": 3,
+      "val": "Ы",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 166,
+      "r": 9,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Героиня одноимённого фильма с Одри Тоту",
+      "arrow": "arrow-r",
+      "targetWord": "АМЕЛИ"
+    },
+    {
+      "id": 167,
+      "r": 9,
+      "c": 5,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 168,
+      "r": 9,
+      "c": 6,
+      "val": "М",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 169,
+      "r": 9,
+      "c": 7,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 170,
+      "r": 9,
+      "c": 8,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 171,
+      "r": 9,
+      "c": 9,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 172,
+      "r": 9,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Итальянские изделия из теста с начинкой",
+      "arrow": "arrow-r",
+      "targetWord": "РАВИОЛИ"
+    },
+    {
+      "id": 173,
+      "r": 9,
+      "c": 11,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 174,
+      "r": 9,
+      "c": 12,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 175,
+      "r": 9,
+      "c": 13,
+      "val": "В",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 176,
+      "r": 9,
+      "c": 14,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 177,
+      "r": 9,
+      "c": 15,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 178,
+      "r": 9,
+      "c": 16,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 179,
+      "r": 9,
+      "c": 17,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 180,
+      "r": 10,
+      "c": 0,
+      "val": "",
+      "type": "question",
+      "text": "Необозримый простор",
+      "arrow": "arrow-d-r",
+      "targetWord": "ШИРЬ"
+    },
+    {
+      "id": 181,
+      "r": 10,
+      "c": 1,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 182,
+      "r": 10,
+      "c": 2,
+      "val": "",
+      "type": "question",
+      "text": "Горделивая красавица (перен.)",
+      "arrow": "arrow-r",
+      "targetWord": "ПАВА"
+    },
+    {
+      "id": 183,
+      "r": 10,
+      "c": 3,
+      "val": "П",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 184,
+      "r": 10,
+      "c": 4,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 185,
+      "r": 10,
+      "c": 5,
+      "val": "В",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 186,
+      "r": 10,
+      "c": 6,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 187,
+      "r": 10,
+      "c": 7,
+      "val": "",
+      "type": "question",
+      "text": "Поэма Гомера о событиях Троянской войны",
+      "arrow": "arrow-r",
+      "targetWord": "ИЛИАДА"
+    },
+    {
+      "id": 188,
+      "r": 10,
+      "c": 8,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 189,
+      "r": 10,
+      "c": 9,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 190,
+      "r": 10,
+      "c": 10,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 191,
+      "r": 10,
+      "c": 11,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 192,
+      "r": 10,
+      "c": 12,
+      "val": "Д",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 193,
+      "r": 10,
+      "c": 13,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 194,
+      "r": 10,
+      "c": 14,
+      "val": "",
+      "type": "question",
+      "text": "Денежная единица Литвы до 2015 года",
+      "arrow": "arrow-r",
+      "targetWord": "ЛИТ"
+    },
+    {
+      "id": 195,
+      "r": 10,
+      "c": 15,
+      "val": "Л",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 196,
+      "r": 10,
+      "c": 16,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 197,
+      "r": 10,
+      "c": 17,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 198,
+      "r": 11,
+      "c": 0,
+      "val": "Ш",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 199,
+      "r": 11,
+      "c": 1,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 200,
+      "r": 11,
+      "c": 2,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 201,
+      "r": 11,
+      "c": 3,
+      "val": "Ь",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 202,
+      "r": 11,
+      "c": 4,
+      "val": "",
+      "type": "question",
+      "text": "Комическая сценка клоунов в цирке",
+      "arrow": "arrow-r",
+      "targetWord": "АНТРЕ"
+    },
+    {
+      "id": 203,
+      "r": 11,
+      "c": 5,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 204,
+      "r": 11,
+      "c": 6,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 205,
+      "r": 11,
+      "c": 7,
+      "val": "Т",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 206,
+      "r": 11,
+      "c": 8,
+      "val": "Р",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 207,
+      "r": 11,
+      "c": 9,
+      "val": "Е",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 208,
+      "r": 11,
+      "c": 10,
+      "val": "",
+      "type": "question",
+      "text": "Итальянская марка вермута",
+      "arrow": "arrow-r",
+      "targetWord": "ЧИНЗАНО"
+    },
+    {
+      "id": 209,
+      "r": 11,
+      "c": 11,
+      "val": "Ч",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 210,
+      "r": 11,
+      "c": 12,
+      "val": "И",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 211,
+      "r": 11,
+      "c": 13,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 212,
+      "r": 11,
+      "c": 14,
+      "val": "З",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 213,
+      "r": 11,
+      "c": 15,
+      "val": "А",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 214,
+      "r": 11,
+      "c": 16,
+      "val": "Н",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    },
+    {
+      "id": 215,
+      "r": 11,
+      "c": 17,
+      "val": "О",
+      "type": "letter",
+      "text": "",
+      "arrow": "",
+      "targetWord": ""
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "r1": 0,
+      "c1": 0,
+      "r2": 3,
+      "c2": 3,
+      "url": "data:image/jpeg;base64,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",
+      "text": "Кто на фотографии?",
+      "arrowOriginId": 21,
+      "arrowDir": "arrow-r"
+    }
+  ]
+}
